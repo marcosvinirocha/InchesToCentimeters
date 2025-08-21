@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">InchesToCentimeters</string>
+    <string name="button_convert">Convert</string>
+    <string name="error_message">Erro ao converter</string>
+</resources>
